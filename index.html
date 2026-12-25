@@ -75,6 +75,15 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 .js .card.rv.in:hover{transform:translateY(-4px);transition-duration:.3s}
 @media(max-width:720px){.about{grid-template-columns:1fr;gap:8px}.grid{grid-template-columns:1fr}nav .links{gap:14px}section{padding:64px 0}.hero{padding-top:64px}}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.portrait{position:absolute;z-index:1;bottom:0;left:max(48%,calc(50% - 30px));width:min(640px,50vw);aspect-ratio:1;pointer-events:none}
+.portrait::before,.portrait::after{content:"";position:absolute;border-radius:50%}
+.portrait img{position:absolute;z-index:1;left:0;bottom:0;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.portrait::before{left:17%;right:15%;top:5%;aspect-ratio:1;background:var(--ac)}
+.portrait img{filter:grayscale(1) contrast(1.08)}
+@media(min-width:861px) and (max-width:1100px){.hero p.sub{max-width:400px}}
+@media(max-width:860px){.hero{display:block;padding-top:16px}.portrait{position:relative;left:auto;width:min(420px,100%);margin:0 auto}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -82,7 +91,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 <nav><div class="wrap"><a class="logo" href="#top">RT<i>.</i></a>
 <div class="links mono"><a href="#reel">Reel</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
 
-<header class="hero" id="top"><div class="wrap rv">
+<header class="hero" id="top"><div class="portrait rv"><img src="portrait.webp" alt="Roman Tokarev"></div><div class="wrap rv">
 <div class="mono">Portfolio — 2026</div>
 <h1>Roman<br>Tokarev<span>.</span></h1>
 <p class="sub">Motion Designer. VFX, 2D character animation, and basic 3D product animation.</p>
