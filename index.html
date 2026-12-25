@@ -58,7 +58,6 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin:8px 0 40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.3s}
 .card:hover{transform:translateY(-4px);border-color:var(--ac)}
 .card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
-.card video[aria-label="Stabilize Motion"]{object-fit:contain}
 .card .meta{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .card .meta .mono{text-align:right}
 .card.hide{display:none}
@@ -67,7 +66,7 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin:8px 0 40px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 28px}
 .chips span{border:1px solid var(--line);padding:8px 16px;border-radius:8px}
 .chips.sw span{color:var(--ac);border-color:#4a2418}
-.contact a.big{font-size:clamp(28px,5vw,56px);font-weight:700;letter-spacing:-.02em;display:inline-block;margin:8px 0}
+.contact a.big{font-size:clamp(20px,5vw,56px);overflow-wrap:anywhere;font-weight:700;letter-spacing:-.02em;display:inline-block;margin:8px 0}
 .contact a.big:hover{color:var(--ac)}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:13px}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s,border-color .3s}
@@ -117,7 +116,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 <section id="contact" class="contact"><div class="wrap rv">
 <div class="mono">04 — Contact</div><h2>Let's work together</h2>
 <a class="big" href="https://t.me/esixfadee" target="_blank" rel="noopener">Telegram → @esixfadee</a><br>
-<span class="mono">Email: coming soon</span>
+<a class="big" href="mailto:232111rt@gmail.com">Gmail → 232111rt@gmail.com</a><br>
+<a class="big" href="https://x.com/esixfade" target="_blank" rel="noopener">X → @esixfade</a><br>
+<a class="big" href="https://www.instagram.com/senpu.liva/" target="_blank" rel="noopener">Instagram → @senpu.liva</a><br>
 </div></section>
 
 <footer><div class="wrap">© 2026 Roman Tokarev<br>Brand animations shown are personal concept work for portfolio purposes only. Not affiliated with or endorsed by the brands shown. All trademarks belong to their owners.</div></footer>
@@ -128,7 +129,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 const items=[
 ["NY_Scene","NY Scene","VFX / Compositing"],
 ["Kinetic_Typo","Kinetic Typo","Kinetic Typography"],
-["Kinetic_Text","Kinetic Text","Kinetic Typography"],
+["Motion_Ready_Titles","Motion Ready Titles","Kinetic Typography"],
+["YouTube_Channel_Promo","YouTube Channel Promo","Motion Design"],
+["Design_News_Intro","Design News Intro","Motion Design"],
 ["Max_animation","Max Animation","2D Character Animation"],
 ["sony_WH-1000XM4","Headphones Product Animation","3D Animation"],
 ["Option_1","Parallax Option 1","Parallax"],
@@ -138,7 +141,6 @@ const items=[
 ["Screen_Tracking","Screen Tracking","Tracking"],
 ["2D_Tracking_Rotation","2D Tracking Rotation","Tracking"],
 ["Speed_Tracker","Speed Tracker","Tracking"],
-["Stabilize_motion","Stabilize Motion","Tracking"],
 ["Warp_Stabilization","Warp Stabilization","Tracking"]];
 const cats=["All",...new Set(items.map(i=>i[2]))];
 const grid=document.getElementById('grid'),fl=document.getElementById('filters'),player=document.getElementById('player');
