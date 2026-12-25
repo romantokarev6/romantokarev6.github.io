@@ -62,10 +62,11 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin:8px 0 40px}
 .card .meta .mono{text-align:right}
 .card.hide{display:none}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.about p{font-size:20px;color:#cfcdc8}
+.about p{font-size:20px;color:#cfcdc8;margin-bottom:16px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 28px}
 .chips span{border:1px solid var(--line);padding:8px 16px;border-radius:8px}
-.chips.sw span{color:var(--ac);border-color:#4a2418}
+.chips.sw span{color:var(--ac);border-color:#4a2418;display:inline-flex;align-items:center;gap:10px}
+.chips.sw b{width:28px;height:28px;border-radius:6px;display:grid;place-items:center;font-size:13px}
 .contact a.big{font-size:clamp(20px,5vw,56px);overflow-wrap:anywhere;font-weight:700;letter-spacing:-.02em;display:inline-block;margin:8px 0}
 .contact a.big:hover{color:var(--ac)}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:13px}
@@ -105,12 +106,18 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 <section id="about"><div class="wrap rv">
 <div class="mono">03 — About</div><h2>About</h2>
 <div class="about">
-<p>I've been working in motion design for a year and a half, and I keep sharpening my skills and exploring new directions. I'm looking for a stable job, either solo or as part of a team.</p>
+<div>
+<p>Hi! My name is Roman. I’m a motion designer with a year and a half of experience.</p>
+<p>I work in Adobe apps: After Effects, Premiere Pro, Photoshop, Lightroom, and Audition.</p>
+<p>I also use AI tools in my workflow to automate some processes.</p>
+<p>I’m looking for a long-term collaboration or a project, and I’m comfortable working on a team or solo.</p>
+<p>I’d love to hear from you and get the chance to work together. Thank you!</p>
+</div>
 <div>
 <div class="mono">Skills</div>
 <div class="chips"><span>Motion Design</span><span>VFX</span><span>3D Animation</span><span>2D Character Animation</span></div>
 <div class="mono">Software</div>
-<div class="chips sw"><span>After Effects</span><span>Premiere Pro</span><span>Photoshop</span></div>
+<div class="chips sw"><span><b aria-hidden="true" style="background:#00005b;color:#9999ff">Ae</b>After Effects</span><span><b aria-hidden="true" style="background:#00005b;color:#9999ff">Pr</b>Premiere Pro</span><span><b aria-hidden="true" style="background:#001e36;color:#31a8ff">Ps</b>Photoshop</span><span><b aria-hidden="true" style="background:#001e36;color:#31a8ff">Lr</b>Lightroom</span><span><b aria-hidden="true" style="background:#00005b;color:#9999ff">Au</b>Audition</span></div>
 </div></div></div></section>
 
 <section id="contact" class="contact"><div class="wrap rv">
