@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Tokarev — Motion Designer</title>
+<meta name="description" content="Motion Designer. VFX, 3D and 2D character animation.">
+<meta name="theme-color" content="#111214">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Roman Tokarev — Motion Designer">
+<meta property="og:description" content="Motion Designer. VFX, 3D and 2D character animation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111214'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FF4A1C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#111214;--fg:#ECEAE5;--ac:#FF4A1C;--mut:#8b8a86;--line:#26282c;--card:#17181b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--fg);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(17,18,20,.85);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .links{display:flex;gap:24px}
+nav a:hover{color:var(--ac)}
+.logo{font-weight:700}
+.logo i{color:var(--ac);font-style:normal}
+section{padding:96px 0}
+h1{font-size:clamp(48px,10vw,128px);line-height:.95;letter-spacing:-.04em;font-weight:700;margin-top:16px}
+h1 span{color:var(--ac)}
+h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin:8px 0 40px}
+.hero{padding:120px 0 80px;min-height:78vh;display:flex;align-items:center}
+.hero p.sub{margin:28px 0 36px;font-size:20px;color:var(--mut);max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:999px;border:1px solid var(--fg);font-weight:500;transition:.25s}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:#111}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac);color:var(--ac)}
+.btn.pri:hover{background:var(--fg);border-color:var(--fg);color:#111}
+.reel{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.reel video{width:100%;height:100%;object-fit:cover;opacity:.55;transition:.5s}
+.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reel:hover video{opacity:.8;transform:scale(1.03)}
+.reel .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.reel .play .mono{color:var(--fg)}
+.reel .dot{width:84px;height:84px;border-radius:50%;background:var(--ac);display:grid;place-items:center;transition:.3s}
+.reel:hover .dot{transform:scale(1.1)}
+.reel .dot::after{content:"";border-left:22px solid #111;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.ext{display:inline-block;margin-top:16px}
+.ext:hover{color:var(--ac)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:none;border:1px solid var(--line);color:var(--fg);padding:8px 16px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px;transition:.2s}
+.filters button:hover{border-color:var(--ac)}
+.filters button.on{background:var(--ac);border-color:var(--ac);color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.card .meta{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card .meta .mono{text-align:right}
+.card.hide{display:none}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{font-size:20px;color:#cfcdc8}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 28px}
+.chips span{border:1px solid var(--line);padding:8px 16px;border-radius:8px}
+.chips.sw span{color:var(--ac);border-color:#4a2418}
+.contact a.big{font-size:clamp(28px,5vw,56px);font-weight:700;letter-spacing:-.02em;display:inline-block;margin:8px 0}
+.contact a.big:hover{color:var(--ac)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:13px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s,border-color .3s}
+.js .rv.in{opacity:1;transform:none}
+.js .card.rv.in:hover{transform:translateY(-4px);transition-duration:.3s}
+@media(max-width:720px){.about{grid-template-columns:1fr;gap:8px}.grid{grid-template-columns:1fr}nav .links{gap:14px}section{padding:64px 0}.hero{padding-top:64px}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">RT<i>.</i></a>
+<div class="links mono"><a href="#reel">Reel</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero" id="top"><div class="wrap rv">
+<div class="mono">Portfolio — 2026</div>
+<h1>Roman<br>Tokarev<span>.</span></h1>
+<p class="sub">Motion Designer. VFX, 3D and 2D character animation.</p>
+<div class="btns"><a class="btn pri" href="#reel">Watch showreel</a><a class="btn" href="#contact">Contact</a></div>
+</div></header>
+
+<section id="reel"><div class="wrap rv">
+<div class="mono">01 — Showreel</div><h2>Showreel</h2>
+<a class="reel" id="player" href="https://vimeo.com/1257872121" target="_blank" rel="noopener" aria-label="Play showreel">
+<video muted loop autoplay playsinline poster="posters/NY_Scene.jpg" src="previews/NY_Scene.mp4"></video>
+<div class="play"><div class="dot"></div><span class="mono">Play showreel</span></div></a>
+<a class="mono ext" href="https://vimeo.com/1257872121" target="_blank" rel="noopener">Open on Vimeo →</a>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="mono rv">02 — Selected work</div><h2 class="rv">Selected work</h2>
+<div class="filters rv" id="filters"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="about"><div class="wrap rv">
+<div class="mono">03 — About</div><h2>About</h2>
+<div class="about">
+<p>I've been working in motion design for a year and a half, and I keep sharpening my skills and exploring new directions. I'm looking for a stable job, either solo or as part of a team.</p>
+<div>
+<div class="mono">Skills</div>
+<div class="chips"><span>Motion Design</span><span>VFX</span><span>3D Animation</span><span>2D Character Animation</span></div>
+<div class="mono">Software</div>
+<div class="chips sw"><span>After Effects</span><span>Premiere Pro</span><span>Photoshop</span></div>
+</div></div></div></section>
+
+<section id="contact" class="contact"><div class="wrap rv">
+<div class="mono">04 — Contact</div><h2>Let's work together</h2>
+<a class="big" href="https://t.me/esixfadee" target="_blank" rel="noopener">Telegram → @esixfadee</a><br>
+<span class="mono">Email: coming soon</span>
+</div></section>
+
+<footer><div class="wrap">© 2026 Roman Tokarev<br>Brand animations shown are personal concept work for portfolio purposes only. Not affiliated with or endorsed by the brands shown. All trademarks belong to their owners.</div></footer>
+
+<script>
+// Works: [file name in previews/ and posters/, title, category].
+// To remove a work, delete its line. The filters update by themselves.
+const items=[
+["NY_Scene","NY Scene","VFX / Compositing"],
+["Kinetic_Typo","Kinetic Typo","Kinetic Typography"],
+["Kinetic_Text","Kinetic Text","Kinetic Typography"],
+["Max_animation","Max Animation","2D Character Animation"],
+["sony_WH-1000XM4","Headphones Product Animation","3D Animation"],
+["Option_1","Parallax Option 1","Parallax"],
+["HUD_Tracking_for_a_Character","HUD Tracking for a Character","Tracking"],
+["Industrial_3D_Tracking","Industrial 3D Tracking","Tracking"],
+["Replacing_a_billboard_screen","Replacing a Billboard Screen","Tracking"],
+["Screen_Tracking","Screen Tracking","Tracking"],
+["2D_Tracking_Rotation","2D Tracking Rotation","Tracking"],
+["Speed_Tracker","Speed Tracker","Tracking"],
+["Stabilize_motion","Stabilize Motion","Tracking"],
+["Warp_Stabilization","Warp Stabilization","Tracking"]];
+const cats=["All",...new Set(items.map(i=>i[2]))];
+const grid=document.getElementById('grid'),fl=document.getElementById('filters'),player=document.getElementById('player');
+grid.innerHTML=items.map(([f,t,c])=>`<div class="card rv" data-c="${c}"><video muted loop playsinline preload="none" poster="posters/${f}.jpg" src="previews/${f}.mp4" aria-label="${t}"></video><div class="meta"><span>${t}</span><span class="mono">${c}</span></div></div>`).join('');
+fl.innerHTML=cats.map((c,i)=>`<button type="button" class="${i?'':'on'}">${c}</button>`).join('');
+// Previews play only while they are on screen
+const vio=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.25});
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.card video,.reel video').forEach(v=>{v.muted=true;vio.observe(v)});
+document.querySelectorAll('.rv').forEach(e=>rio.observe(e));
+fl.onclick=e=>{if(e.target.tagName!=='BUTTON')return;
+fl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===e.target));
+const c=e.target.textContent;
+document.querySelectorAll('.card').forEach(k=>{k.classList.toggle('hide',c!=='All'&&k.dataset.c!==c);k.classList.add('in')})};
+// The showreel opens in place; Cmd/Ctrl-click still opens Vimeo
+player.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+const box=document.createElement('div');box.className='reel';
+box.innerHTML='<iframe src="https://player.vimeo.com/video/1257872121?autoplay=1&color=FF4A1C" title="Showreel" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+player.replaceWith(box)};
+</script>
+</body>
+</html>
