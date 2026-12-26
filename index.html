@@ -178,5 +178,13 @@ const box=document.createElement('div');box.className='reel';
 box.innerHTML='<iframe src="https://player.vimeo.com/video/1257872121?autoplay=1&color=FF4A1C" title="Showreel" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
 player.replaceWith(box)};
 </script>
+<script>
+// Visit counter: city and time only. Open the site once with ?me=1 to stop counting your own visits.
+try{const q=new URLSearchParams(location.search);
+if(q.has('me'))localStorage.setItem('me',q.get('me'));
+if(location.hostname==='romantokarev6.github.io'&&localStorage.getItem('me')!=='1'&&!sessionStorage.getItem('hit')){
+sessionStorage.setItem('hit','1');
+navigator.sendBeacon('https://stats.232111rt.workers.dev/hit?r='+encodeURIComponent(q.get('r')||''))}}catch(e){}
+</script>
 </body>
 </html>
